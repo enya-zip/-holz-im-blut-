@@ -1,0 +1,39 @@
+{
+  "testedAt": "2026-11-13T14:47:38.264Z",
+  "testScope": "Local browser actual touch/mouse with simulated websocket; shared production scores not tested",
+  "intro": {
+    "phase": "won",
+    "score": 4938,
+    "moves": 2,
+    "stars": 3
+  },
+  "one": {
+    "phase": "won",
+    "score": 4938,
+    "moves": 2,
+    "stars": 3
+  },
+  "two": {
+    "phase": "won",
+    "score": 4903,
+    "moves": 3,
+    "stars": 3
+  },
+  "audio": {
+    "music": true,
+    "effects": false
+  },
+  "prefs": {
+    "music": false,
+    "sfx": false,
+    "motion": false
+  },
+  "errors": [],
+  "missing": [],
+  "bounds": {
+    "w": 320,
+    "sw": 320,
+    "h": 568,
+    "sh": 568
+  }
+}

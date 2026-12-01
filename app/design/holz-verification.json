@@ -1,0 +1,52 @@
+{
+  "qaName": "QA-Holz-37869",
+  "public": true,
+  "sharedScoresAfterReload": true,
+  "secondSession": true,
+  "retrySaving": true,
+  "normalBoard": {
+    "season": "Holz im Blut · 2026",
+    "records": []
+  },
+  "loss": {
+    "phase": "lost",
+    "checks": 3
+  },
+  "testedAt": "2026-11-13T14:52:21.641Z",
+  "testScope": "Public production in Chromium mobile emulation; actual input and real server scores",
+  "intro": {
+    "phase": "won",
+    "score": 4938,
+    "moves": 2,
+    "stars": 3
+  },
+  "one": {
+    "phase": "won",
+    "score": 4938,
+    "moves": 2,
+    "stars": 3
+  },
+  "two": {
+    "phase": "won",
+    "score": 4903,
+    "moves": 3,
+    "stars": 3
+  },
+  "audio": {
+    "music": true,
+    "effects": false
+  },
+  "prefs": {
+    "music": false,
+    "sfx": false,
+    "motion": false
+  },
+  "errors": [],
+  "missing": [],
+  "bounds": {
+    "w": 320,
+    "sw": 320,
+    "h": 568,
+    "sh": 568
+  }
+}

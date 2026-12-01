@@ -1,0 +1,6 @@
+id,role,type,description,size/ratio,style line ref,source
+hero,start screen and main menu,image,cinematic alpine timber workshop,2:3,STYLE-1,built-in imagegen fallback
+cover,launch cover and social images,image,composed workshop artwork with crisp typography,3:2,STYLE-1,generated art with authored composition
+tools,interactive game geometry,canvas,precisely drawn hammer saw drill square wall roof,logical 360x340,STYLE-1,authored vector geometry
+music,background loop,audio,94 BPM instrumental boom-bap hip-hop with drums bass and Rhodes,30 seconds,AUDIO-2,Sonilo Music job 52ce7c74-9ad2-4087-8583-056c55894142
+sfx,instant action feedback,audio,hammer thuds and success chimes,short one-shots,AUDIO-1,Web Audio synthesis

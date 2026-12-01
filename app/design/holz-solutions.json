@@ -1,0 +1,1559 @@
+[
+  {
+    "level": 1,
+    "score": 4938,
+    "beams": [
+      {
+        "a": 1,
+        "b": 5,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 6,
+        "thick": false
+      }
+    ],
+    "budget": 28,
+    "moves": 2
+  },
+  {
+    "level": 2,
+    "score": 4903,
+    "beams": [
+      {
+        "a": 1,
+        "b": 5,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 4,
+        "thick": false
+      }
+    ],
+    "budget": 43,
+    "moves": 3
+  },
+  {
+    "level": 3,
+    "score": 4868,
+    "beams": [
+      {
+        "a": 1,
+        "b": 5,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 0,
+        "b": 5,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 5,
+        "thick": false
+      }
+    ],
+    "budget": 58,
+    "moves": 4
+  },
+  {
+    "level": 4,
+    "score": 4833,
+    "beams": [
+      {
+        "a": 1,
+        "b": 5,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 4,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 6,
+        "thick": false
+      }
+    ],
+    "budget": 88,
+    "moves": 5
+  },
+  {
+    "level": 5,
+    "score": 4798,
+    "beams": [
+      {
+        "a": 4,
+        "b": 5,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 5,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 0,
+        "b": 5,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 5,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "thick": false
+      }
+    ],
+    "budget": 100,
+    "moves": 6
+  },
+  {
+    "level": 6,
+    "score": 4763,
+    "beams": [
+      {
+        "a": 4,
+        "b": 5,
+        "thick": false
+      },
+      {
+        "a": 5,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 5,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 4,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 6,
+        "thick": false
+      }
+    ],
+    "budget": 110,
+    "moves": 7
+  },
+  {
+    "level": 7,
+    "score": 4723,
+    "beams": [
+      {
+        "a": 5,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 0,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 8,
+        "thick": false
+      }
+    ],
+    "budget": 119,
+    "moves": 8
+  },
+  {
+    "level": 8,
+    "score": 4688,
+    "beams": [
+      {
+        "a": 5,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 6,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 5,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 9,
+        "thick": false
+      }
+    ],
+    "budget": 122,
+    "moves": 9
+  },
+  {
+    "level": 9,
+    "score": 4653,
+    "beams": [
+      {
+        "a": 5,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 6,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 0,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 8,
+        "thick": false
+      }
+    ],
+    "budget": 141,
+    "moves": 10
+  },
+  {
+    "level": 10,
+    "score": 4618,
+    "beams": [
+      {
+        "a": 5,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 6,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 5,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 9,
+        "thick": false
+      }
+    ],
+    "budget": 133,
+    "moves": 11
+  },
+  {
+    "level": 11,
+    "score": 4583,
+    "beams": [
+      {
+        "a": 5,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 6,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 0,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 8,
+        "thick": true
+      }
+    ],
+    "budget": 148,
+    "moves": 12
+  },
+  {
+    "level": 12,
+    "score": 4618,
+    "beams": [
+      {
+        "a": 5,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 6,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 5,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 9,
+        "thick": false
+      }
+    ],
+    "budget": 133,
+    "moves": 11
+  },
+  {
+    "level": 13,
+    "score": 4513,
+    "beams": [
+      {
+        "a": 6,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 9,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 10,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 0,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 11,
+        "thick": false
+      }
+    ],
+    "budget": 201,
+    "moves": 14
+  },
+  {
+    "level": 14,
+    "score": 4513,
+    "beams": [
+      {
+        "a": 6,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 9,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 10,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 5,
+        "b": 10,
+        "thick": false
+      }
+    ],
+    "budget": 201,
+    "moves": 14
+  },
+  {
+    "level": 15,
+    "score": 4513,
+    "beams": [
+      {
+        "a": 6,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 9,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 10,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 0,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 11,
+        "thick": false
+      }
+    ],
+    "budget": 201,
+    "moves": 14
+  },
+  {
+    "level": 16,
+    "score": 4513,
+    "beams": [
+      {
+        "a": 6,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 9,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 10,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 5,
+        "b": 10,
+        "thick": false
+      }
+    ],
+    "budget": 181,
+    "moves": 14
+  },
+  {
+    "level": 17,
+    "score": 4478,
+    "beams": [
+      {
+        "a": 6,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 9,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 10,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 0,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 11,
+        "thick": true
+      }
+    ],
+    "budget": 208,
+    "moves": 15
+  },
+  {
+    "level": 18,
+    "score": 4513,
+    "beams": [
+      {
+        "a": 6,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 9,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 10,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 6,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 5,
+        "b": 10,
+        "thick": false
+      }
+    ],
+    "budget": 181,
+    "moves": 14
+  },
+  {
+    "level": 19,
+    "score": 4303,
+    "beams": [
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 9,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 10,
+        "b": 11,
+        "thick": true
+      },
+      {
+        "a": 11,
+        "b": 12,
+        "thick": true
+      },
+      {
+        "a": 12,
+        "b": 13,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 5,
+        "b": 12,
+        "thick": false
+      },
+      {
+        "a": 0,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 12,
+        "thick": false
+      },
+      {
+        "a": 6,
+        "b": 12,
+        "thick": true
+      }
+    ],
+    "budget": 238,
+    "moves": 20
+  },
+  {
+    "level": 20,
+    "score": 4408,
+    "beams": [
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 9,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 10,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 11,
+        "b": 12,
+        "thick": false
+      },
+      {
+        "a": 12,
+        "b": 13,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 5,
+        "b": 12,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 5,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 5,
+        "b": 13,
+        "thick": false
+      }
+    ],
+    "budget": 203,
+    "moves": 17
+  },
+  {
+    "level": 21,
+    "score": 4408,
+    "beams": [
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 9,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 10,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 11,
+        "b": 12,
+        "thick": false
+      },
+      {
+        "a": 12,
+        "b": 13,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 5,
+        "b": 12,
+        "thick": false
+      },
+      {
+        "a": 0,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 12,
+        "thick": false
+      },
+      {
+        "a": 6,
+        "b": 12,
+        "thick": false
+      }
+    ],
+    "budget": 203,
+    "moves": 17
+  },
+  {
+    "level": 22,
+    "score": 4373,
+    "beams": [
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 9,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 10,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 11,
+        "b": 12,
+        "thick": false
+      },
+      {
+        "a": 12,
+        "b": 13,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 5,
+        "b": 12,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 5,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 5,
+        "b": 13,
+        "thick": true
+      }
+    ],
+    "budget": 253,
+    "moves": 18
+  },
+  {
+    "level": 23,
+    "score": 4408,
+    "beams": [
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 9,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 10,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 11,
+        "b": 12,
+        "thick": false
+      },
+      {
+        "a": 12,
+        "b": 13,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 5,
+        "b": 12,
+        "thick": false
+      },
+      {
+        "a": 0,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 12,
+        "thick": false
+      },
+      {
+        "a": 6,
+        "b": 12,
+        "thick": false
+      }
+    ],
+    "budget": 241,
+    "moves": 17
+  },
+  {
+    "level": 24,
+    "score": 4408,
+    "beams": [
+      {
+        "a": 7,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 8,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 9,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 10,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 11,
+        "b": 12,
+        "thick": false
+      },
+      {
+        "a": 12,
+        "b": 13,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 8,
+        "thick": false
+      },
+      {
+        "a": 2,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 10,
+        "thick": false
+      },
+      {
+        "a": 4,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 5,
+        "b": 12,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 7,
+        "thick": false
+      },
+      {
+        "a": 1,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 9,
+        "thick": false
+      },
+      {
+        "a": 3,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 5,
+        "b": 11,
+        "thick": false
+      },
+      {
+        "a": 5,
+        "b": 13,
+        "thick": false
+      }
+    ],
+    "budget": 239,
+    "moves": 17
+  }
+]
